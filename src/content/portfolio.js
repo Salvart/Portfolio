@@ -62,14 +62,11 @@ export const sections = [
     name: { es: 'Formación', en: 'Education' },
     layout: 'horizontal',
     left: {
-      label: { es: 'FORMACIÓN', en: 'EDUCATION' },
+      label: { es: 'EDUCACIÓN', en: 'EDUCATION' },
       lines: {
         es: ['Tres titulaciones entre hardware, redes y desarrollo de videojuegos.'],
         en: ['Three degrees across hardware, networks and game development.']
-      }
-    },
-    right: {
-      label: { es: 'TRAYECTORIA', en: 'BACKGROUND' },
+      },
       studies: [
         {
           period: '2011 — 2017',
@@ -102,6 +99,116 @@ export const sections = [
           detail: {
             es: 'Servidores, redes, seguridad y bases de datos.',
             en: 'Servers, networking, security and databases.'
+          }
+        }
+      ]
+    },
+    right: {
+      label: { es: 'TRABAJOS', en: 'JOBS' },
+      jobs: [
+        {
+          company: 'PPG Studios',
+          role: {
+            es: 'Full Stack Developer | Senior Environment Artist',
+            en: 'Full Stack Developer | Senior Environment Artist'
+          },
+          period: 'September 2023 — Present',
+          location: { es: 'Provincia de Madrid', en: 'Madrid Province' },
+          bullets: {
+            es: [
+              'Aplicaciones de visualización arquitectónica y soluciones Digital Twin con C++, .NET, React/Angular, MySQL y Unreal Engine.',
+              'CRM en .NET con APIs y ASP.NET, frontend en TypeScript/Angular y launcher React sobre Unreal Engine. CI/CD con GitHub Actions y Docker; despliegue en Supabase y Vercel.'
+            ],
+            en: [
+              'Architectural visualization apps and Digital Twin solutions with C++, .NET, React/Angular, MySQL and Unreal Engine.',
+              'Built a .NET CRM with APIs and ASP.NET, a TypeScript/Angular frontend and a React launcher for Unreal Engine. CI/CD with GitHub Actions and Docker; deployed on Supabase and Vercel.'
+            ]
+          }
+        },
+        {
+          company: 'Path Games',
+          role: {
+            es: 'Artista de entornos (trabajo a tiempo parcial | colaboración)',
+            en: 'Environment Artist (Part time Job | Collaboration)'
+          },
+          period: 'June 2018 — Present',
+          location: { es: 'Madrid', en: 'Madrid' },
+          bullets: {
+            es: [
+              'Assets para un juego de terror en PS4/PS5 y Steam: high/low poly, UVs, texturizado, rigging, shaders y animaciones en UE4.',
+              'Desarrollo con C++, Python, .NET, JavaScript, React, Node.js, Angular, Unreal Engine y Unity.'
+            ],
+            en: [
+              'Assets for a horror game on PS4/PS5 and Steam: high/low poly, UVs, texturing, rigging, shaders and UE4 animations.',
+              'Development with C++, Python, .NET, JavaScript, React, Node.js, Angular, Unreal Engine and Unity.'
+            ]
+          }
+        },
+        {
+          company: 'AA Arquitectos',
+          role: {
+            es: 'Artista de entornos 3D',
+            en: '3D Environment Artist'
+          },
+          period: 'August 2023 — September 2023',
+          location: { es: 'Madrid', en: 'Madrid' },
+          bullets: {
+            es: ['Diseño de planos de construcción para obras y edificios con Unreal Engine, Maya y AutoCAD.'],
+            en: ['Design of construction plans for works and buildings with Unreal Engine, Maya, Autocad.']
+          }
+        },
+        {
+          company: 'Voxel School',
+          role: {
+            es: 'Instructor 3D (mentor de modelado y texturizado)',
+            en: '3D Instructor (Modeling & Texturing Mentor)'
+          },
+          period: 'March 2022 — August 2023',
+          location: { es: 'Madrid', en: 'Madrid' },
+          bullets: {
+            es: [
+              'Mentoría de materiales y texturizado (Substance), fotogrametría (Reality Capture) y Unreal Engine con Blueprints y C++.'
+            ],
+            en: [
+              'Mentored materials and texturing (Substance), photogrammetry (Reality Capture) and Unreal Engine with Blueprints and C++.'
+            ]
+          }
+        },
+        {
+          company: 'WEWORK Factory',
+          role: {
+            es: 'Artista de entornos',
+            en: 'Environment Artist'
+          },
+          period: 'May 2019 — April 2022',
+          location: { es: 'Madrid', en: 'Madrid' },
+          bullets: {
+            es: [
+              'Modelado y composición 3D en 3ds Max/Maya para anuncios, entornos y sombreado hiperrealista en UE4 y Unity 5, con herramientas en React y .NET.'
+            ],
+            en: [
+              '3D modeling and composition in 3ds Max/Maya for ads, environments and hyperrealistic shading in UE4 and Unity 5, with React and .NET tools.'
+            ]
+          }
+        },
+        {
+          company: 'Freelance Artist / Kinoko Studios / LEVEL-VR / P.Ink Design / Hydra Interactive Entertainment',
+          role: {
+            es: 'Artista freelance y colaboraciones',
+            en: 'Freelance Artist and collaborations'
+          },
+          period: '2013 — 2019',
+          location: {
+            es: 'Madrid y alrededores',
+            en: 'Madrid and surrounding areas'
+          },
+          bullets: {
+            es: [
+              'Proyectos de modelado, texturizado, iluminación, animación, interfaces y arte pixel/voxel en equipos Scrum con foco en optimización gráfica.'
+            ],
+            en: [
+              'Modeling, texturing, lighting, animation, interfaces and pixel/voxel art in Scrum teams focused on graphical optimization.'
+            ]
           }
         }
       ]

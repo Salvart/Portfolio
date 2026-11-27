@@ -22,6 +22,27 @@ function StudyList({ studies, lang }) {
   )
 }
 
+function JobList({ jobs, lang }) {
+  return (
+    <div className="job-list" tabIndex={0}>
+      {jobs.map((job, i) => (
+        <article className="job" key={i}>
+          <span className="job-company">{job.company}</span>
+          <span className="job-role">{job.role[lang]}</span>
+          <span className="job-meta">
+            {job.period} · {job.location[lang]}
+          </span>
+          <ul className="job-bullets">
+            {job.bullets[lang].map((bullet, j) => (
+              <li key={j}>{bullet}</li>
+            ))}
+          </ul>
+        </article>
+      ))}
+    </div>
+  )
+}
+
 function ProjectList({ projects, more, lang }) {
   return (
     <>
@@ -69,6 +90,7 @@ export default function SceneText({ section, lang, transitioning }) {
           <div className="text-block text-left">
             <span className="eyebrow">{section.left.label[lang]}</span>
             <Lines lines={section.left.lines?.[lang]} />
+            {section.left.studies && <StudyList studies={section.left.studies} lang={lang} />}
             {section.left.link && (
               <a
                 className="standalone-link"
@@ -80,10 +102,11 @@ export default function SceneText({ section, lang, transitioning }) {
               </a>
             )}
           </div>
-          <div className="text-block text-right">
+          <div className={`text-block text-right ${section.right.jobs ? 'jobs-window' : ''}`}>
             <span className="eyebrow">{section.right.label[lang]}</span>
             <Lines lines={section.right.lines?.[lang]} />
             {section.right.studies && <StudyList studies={section.right.studies} lang={lang} />}
+            {section.right.jobs && <JobList jobs={section.right.jobs} lang={lang} />}
             {section.right.projects && (
               <ProjectList
                 projects={section.right.projects}

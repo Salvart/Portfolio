@@ -326,6 +326,90 @@ a:focus-visible {
   font-size: 0.68rem;
 }
 
+/* Historial laboral: todo el texto queda dentro de la ventana, con scroll interno. */
+
+.jobs-window {
+  display: flex;
+  flex-direction: column;
+  max-height: 72vh;
+}
+
+.jobs-window > .eyebrow {
+  flex: none;
+  margin-bottom: 0.45rem;
+}
+
+.job-list {
+  min-height: 0;
+  overflow-y: auto;
+  padding-right: 0.35rem;
+  pointer-events: auto;
+  overscroll-behavior: contain;
+  scrollbar-width: thin;
+  scrollbar-color: rgba(216, 166, 87, 0.45) transparent;
+}
+
+.job-list:focus-visible {
+  outline: 1px solid var(--amber);
+  outline-offset: 0.15rem;
+}
+
+.job-list::-webkit-scrollbar {
+  width: 4px;
+}
+
+.job-list::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+.job-list::-webkit-scrollbar-thumb {
+  background: rgba(216, 166, 87, 0.4);
+  border-radius: 2px;
+}
+
+.job + .job {
+  margin-top: 0.5rem;
+  padding-top: 0.45rem;
+  border-top: 1px solid rgba(216, 166, 87, 0.16);
+}
+
+.job-company {
+  display: block;
+  font-size: clamp(0.68rem, 0.85vw, 0.78rem);
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+.job-role {
+  display: block;
+  margin-top: 0.08rem;
+  color: var(--amber);
+  font-size: 0.64rem;
+  line-height: 1.2;
+}
+
+.job-meta {
+  display: block;
+  margin-top: 0.08rem;
+  color: var(--cyan);
+  font-size: 0.6rem;
+  line-height: 1.2;
+}
+
+.job-bullets {
+  margin: 0.25rem 0 0;
+  padding-left: 0.95rem;
+  list-style: '▪ ';
+}
+
+.job-bullets li {
+  margin-bottom: 0.12rem;
+  overflow-wrap: anywhere;
+  color: var(--muted);
+  font-size: clamp(0.62rem, 0.75vw, 0.68rem);
+  line-height: 1.28;
+}
+
 /* --- Navegación: solo texto --- */
 
 .minimal-nav {
@@ -533,6 +617,14 @@ a:focus-visible {
     margin-top: 0.35rem;
     font-size: 0.64rem;
   }
+
+  .scene-text.horizontal .jobs-window {
+    max-height: 42vh;
+  }
+
+  .job-bullets li {
+    font-size: 0.64rem;
+  }
 }
 
 @media (max-height: 600px) {
@@ -542,6 +634,10 @@ a:focus-visible {
 
   .scene-text.horizontal .text-right {
     max-height: 38vh;
+  }
+
+  .scene-text.horizontal .jobs-window {
+    max-height: 46vh;
   }
 
   .scene-text.vertical .text-top {
